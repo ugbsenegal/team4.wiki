@@ -1,3 +1,8 @@
+
+![](https://github.com/ugbsenegal/team4/blob/master/logo.jpg)
+
+
+
                                                 ### Idée du Projet
 
 Dans un monde où la technologie prend de plus en plus de place, il ne suffit plus d’avoir une simple boutique pour vendre ses articles. En effet, pour pouvoir bénéficier de la visibilité nécessaire, le vendeur ne peut pas se contenter du bouche-à-oreille.
